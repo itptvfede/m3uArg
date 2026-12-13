@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ymMqNfcn/PRINCIPE-1988.jpg" group-title="PELICULA",MISION BOLSA MAGICA 2026
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S4F4H5zQ/bolsa-magica.jpg" group-title="PELICULA",MISION BOLSA MAGICA 2026
 http://simida.cjmpxylza.com/vod/DA1B2237745547ECBDEAB5B89BB0D177_media.ts?dev_id=3e0e73fe2135b292ca7f001afd6508ea&user_id=1021580984&trans_id=vK6zuDRyvEd_2DPg4WdyjtNe&expired=1797216385&app_id=magmob&app_ver=60291&host=ptccloud.lsdwedsfsc.site&media_code=DA1B2237745547ECBDEAB5B89BB0D177&auth_id=1021580984_magmob__0&client_ip=190.124.153.58&token=c4e0ffd9&sign2_method=sign_o3&instance=0&start_moment=1797202133311&sign2=cfc6a5ec22988b0342c359001ccd25cd
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ymMqNfcn/PRINCIPE-1988.jpg" group-title="PELICULA",UN PRINCIPE EN NUEVA YORK 1988
