@@ -1,5 +1,11 @@
 #EXTM3U
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S4F4H5zQ/bolsa-magica.jpg" group-title="PELICULA",LA VIDA SECRETA DE TU MASCOSTAS 2016 
+http://simida.cjmpxylza.com/vod/5704BA5B8B7B4A4D8D866E8F57ED03F7_media.ts?dev_id=6e14f429167a0ab05891dcfb2ad14727&user_id=1065606836&trans_id=wow6vyFUhkr2_dCmabCJYP6tw&expired=1798840798&app_id=com.spanish.latinotvod&app_ver=54608&host=goovdme.967sd1f.homes&media_code=5704BA5B8B7B4A4D8D866E8F57ED03F7&auth_id=1065606836_com.spanish.latinotvod__0&client_ip=190.124.153.58&token=cdf38ee2&sign2_method=sign_o3&instance=0&start_moment=1798826441266&sign2=efd86ffe5869605eed92f737952cbc5e
+
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S4F4H5zQ/bolsa-magica.jpg" group-title="PELICULA",MISION BOLSA MAGICA 2026
 http://simida.cjmpxylza.com/vod/DA1B2237745547ECBDEAB5B89BB0D177_media.ts?dev_id=3e0e73fe2135b292ca7f001afd6508ea&user_id=1021580984&trans_id=vK6zuDRyvEd_2DPg4WdyjtNe&expired=1797216385&app_id=magmob&app_ver=60291&host=ptccloud.lsdwedsfsc.site&media_code=DA1B2237745547ECBDEAB5B89BB0D177&auth_id=1021580984_magmob__0&client_ip=190.124.153.58&token=c4e0ffd9&sign2_method=sign_o3&instance=0&start_moment=1797202133311&sign2=cfc6a5ec22988b0342c359001ccd25cd
 
